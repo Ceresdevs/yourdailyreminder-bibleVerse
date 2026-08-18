@@ -1,0 +1,44 @@
+body {
+    color: #fff;
+    text-shadow: 2px 2px #313030;
+    margin: 0;
+    background-image: url(./bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+}
+
+
+.container {
+    margin: 25px auto;
+    width: 80%;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    padding: 20px;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: hsla(120, 59%, 39%, 0.678);
+    color: #fff;
+    font-weight: 700;
+    border: none;
+}
+p {
+    font-size: 1.5rem;
+}
+h5 {
+    font-size: 2rem;
+    max-width: 600px;
+    margin-top: 0;
+}
